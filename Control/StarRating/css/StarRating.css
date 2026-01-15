@@ -1,0 +1,2 @@
+.star-icon { font-size: 32px; cursor: pointer; margin-right: 5px; color: #cccccc; transition: color 0.2s; }
+.star-icon:hover { transform: scale(1.1); }

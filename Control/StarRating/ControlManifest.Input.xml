@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="BalaControls" constructor="StarRating" version="1.0.0" display-name-key="Star Rating Control" description-key="Visual 1-5 rating slider" control-type="standard">
+    <external-service-usage enabled="false"></external-service-usage>
+    <property name="ratingValue" display-name-key="Rating Value" description-key="Bound to whole number" of-type="Whole.None" usage="bound" required="true" />
+    <resources>
+      <code path="index.ts" order="1"/>
+      <css path="css/StarRating.css" order="1" />
+    </resources>
+  </control>
+</manifest>
